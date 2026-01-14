@@ -20,7 +20,7 @@
     "expo": "~49.0.15",
     "expo-image-picker": "~14.3.2",
     "expo-status-bar": "~1.6.0",
-    "firebase": "^10.7.1",
+    "firebase": "^12.7.0",
     "react": "18.2.0",
     "react-dom": "^18.2.0",
     "react-instantsearch-native": "^6.40.4",
